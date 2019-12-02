@@ -91,6 +91,18 @@ Options:
   --corn            We have corn
   -h, --help        Show this message
 ```
+
+# Suppressing all short options by default
+Using the `explicit_short` setting to OptimistXL::options will prevent short options from being created by default.  You may still use `:short => 'x'` to create a short option.
+Example short_opt4b.rb:
+```
+opts = OptimistXL::options(ARGV, :explicit_short => true) do
+  opt :chickens, "Number of chickens", :default => 4
+  opt :cheese, "Name of the cheese", :type => :string 
+  opt :corn, "We have corn"
+```
+Note that this also suppresses `-h` as an alias for `--help`.
+
 # Short options are auto-merged on the command line
 Like most other option parsers, a short-option is specified with a single-dash and a long-option is specified with a double-dash.  Also, short-option flags can be chained together in a single string on the command-line. e.g: `-a -b -c -d` can be given as `-abcd`.  This can be dangerous or may confuse users if one of the dashes is not given on the command line.
 
@@ -115,7 +127,7 @@ $ ./short_opt5.rb -corn
 {:corn=>true, :orange=>true, :rice=>true, :nice=>true, :help=>false, :corn_given=>true, :orange_given=>true, :rice_given=>true, :nice_given=>true}
 ```
 
-# Which characters can i use for short-options?
+# Which characters can I use for short-options?
 
 It is possible to provide both upper and lowercase letters and other symbols as short-options.  Numbers are not allowed.  While it is possible to use non-letter characters (e.g. $, @, ?, *, etc.) , it is not recommended as it increases the risk that the shell may interpret them in an unexpected manner.
 

@@ -53,4 +53,6 @@ yy class is Float
 zz class is Fixnum
 ```
 ## Customizing types
-At this time, there is no way to define custom types.  The best known method is to use a `:string` type and convert the type after the fact.
+Custom types can be defined by creating a class that inherits from OptimistXL::Option, defines a parse method, and registers the class with Parser.  These custom types can support nearly any custom type.  See `examples/types_custom.rb` or refer to the classes that inherit from `Option`.
+
+

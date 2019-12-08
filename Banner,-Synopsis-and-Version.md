@@ -12,6 +12,7 @@ opts = OptimistXL::options do
   opt :brand, "brand name of the liquid", :type => :string
 end
 ```
+
 ```
 $ ./banners1.rb -h
 Overall synopsis of this program

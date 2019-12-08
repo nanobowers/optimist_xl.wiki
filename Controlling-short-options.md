@@ -94,12 +94,14 @@ Options:
 
 # Suppressing all short options by default
 Using the `explicit_short` setting to OptimistXL::options will prevent short options from being created by default.  You may still use `:short => 'x'` to create a short option.
+
 Example short_opt4b.rb:
-```
-opts = OptimistXL::options(ARGV, :explicit_short => true) do
+```ruby
+opts = OptimistXL::options(ARGV, :explicit_short_opts => true) do
   opt :chickens, "Number of chickens", :default => 4
   opt :cheese, "Name of the cheese", :type => :string 
   opt :corn, "We have corn"
+end
 ```
 Note that this also suppresses `-h` as an alias for `--help`.
 

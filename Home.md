@@ -4,7 +4,10 @@ Welcome to the OptimistXL Documentation and Examples wiki!
 
 [[Medium Example]] - A more comprehensive example and a few variations on it.  Also a discussion of dependencies/conflicts and OptimistXL::die.
 
-[[Commands]] - An example using commands, in a manner similar to `git`, that each have separate options and help.
+
+[[Subcommands]] - An example using sub-commands, in a manner similar to `git`, that each have separate options and help.  This is the new way, and requires fewer lines of code.
+
+[[Commands]] - An example using sub-commands, in a manner similar to `git`, that each have separate options and help.  This is the "old" way, but 
 
 [[Banner, Synopsis and Version]] - Ways to decorate your help message and provide version information.
 
@@ -12,3 +15,4 @@ Welcome to the OptimistXL Documentation and Examples wiki!
 
 [[Controlling Short Options]] - OptimistXL auto-generates short-options.  What you need to know about this behavior and how to wrangle it.
 
+[[Option Aliasing]] - How to alias mutiple short or long names to an option.

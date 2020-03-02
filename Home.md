@@ -7,7 +7,7 @@ Welcome to the OptimistXL Documentation and Examples wiki!
 
 [[Subcommands]] - An example using sub-commands, in a manner similar to `git`, that each have separate options and help.  This is the new way, and requires fewer lines of code.
 
-[[Commands]] - An example using sub-commands, in a manner similar to `git`, that each have separate options and help.  This is the "old" way, but 
+[[Commands]] - An example using sub-commands, in a manner similar to `git`, that each have separate options and help.  This is the "old" way and is more verbose, but may be more flexible.
 
 [[Banner, Synopsis and Version]] - Ways to decorate your help message and provide version information.
 
